@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JG University Landing Page Redesign
 
-## Getting Started
+A modern, responsive landing page redesign inspired by the official JG University website.
 
-First, run the development server:
+Built as part of a frontend internship assignment using Next.js and Tailwind CSS.
+
+---
+
+## Live Demo
+https://reducate-lovat.vercel.app/
+
+---
+
+## Demo Video (Desktop + Mobile Responsive Walkthrough)
+
+🎥 https://drive.google.com/file/d/1eQymfhwIjL1KMYkuEtT71gHLxlZJ5FIv/view?usp=sharing
+
+---
+
+## GitHub Repository
+
+🔗 https://github.com/neharika8/reducate
+
+---
+
+## Tech Stack
+
+- Next.js
+- Tailwind CSS
+- Framer Motion
+- Responsive Design
+
+---
+
+## Features
+
+- Modern Hero Section
+- Fully Responsive Design
+- Animated UI Components
+- About Section
+- Programs Section
+- Testimonials
+- CTA Section
+- Floating Contact Button
+- Professional Footer
+- Smooth Hover Effects
+
+---
+
+## Sections Included
+
+- Navbar
+- Hero Section
+- About
+- Programs
+- Testimonials
+- Call To Action
+- Footer
+
+---
+
+## Design Goals
+
+This redesign focuses on:
+
+- Improved visual hierarchy
+- Clean and modern user interface
+- Enhanced responsiveness
+- Better user engagement
+- Professional educational website aesthetics
+
+---
+
+## Responsive Design
+
+The landing page is optimized for:
+
+- Desktop
+- Tablet
+- Mobile Devices
+
+Tested across multiple screen sizes.
+
+---
+
+## Installation
+
+Clone the repository:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/your-username/jguni-redesign.git
